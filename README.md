@@ -1,2 +1,2 @@
 # niv_details_dos
-This one has housed department of state dataset imported from DOS website 
+These are the nonimmigrant visa classes used in the State Department's annual "Nonimmigrant Visa Issuances by Visa Class and Nationality" tables. Here they are grouped by purpose: 
